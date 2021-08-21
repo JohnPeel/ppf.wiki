@@ -52,17 +52,21 @@ This varies based on Version.
 
 ### Version 0
 
-| Type           | Name           | Expected                   |
-| -------------- | -------------- | -------------------------- |
-| u32            | element_id     | (ignored)                  |
-| u32            | texture_handle | (can be ignored)           |
-| u32            | palette_handle | (can be ignored)           |
-| u32[5]         | unknown0       | ???                        |
-| u32            | path_ptr       |                            |
-| u32            | anim_ptr       |                            |
-| Path?          | path           | if path_ptr != 0           |
-| AnimationInfo? | anim_info      | if anim_ptr != 0           |
-| Texture[*]     | textures       | anim_info.frame_count OR 1 |
+| Type           | Name              | Expected                   |
+| -------------- | ----------------- | -------------------------- |
+| u32            | element_id        | (ignored)                  |
+| u32            | texture_handle    | (can be ignored)           |
+| u32            | palette_handle    | (can be ignored)           |
+| u32            | path_ptr          |                            |
+| u32            | anim_ptr          |                            |
+| f32            | density           | (can be ignored)           |
+| u32            | visual_importance | (can be ignored)           |
+| u32            | memory_importance | (can be ignored)           |
+| u32            | unknown0          | ???                        |
+| u32            | flags             | (can be ignored?)          |
+| Path?          | path              | if path_ptr != 0           |
+| AnimationInfo? | anim_info         | if anim_ptr != 0           |
+| Texture[*]     | textures          | anim_info.frame_count OR 1 |
 
 ? - This exists based on previous values. See Expected.
 
