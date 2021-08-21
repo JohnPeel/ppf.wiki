@@ -150,7 +150,7 @@ This varies based on Version.
 | V16U16   | 0x000d |
 | PAL8     | 0x000e |
 
-`R5G5B5`, `A8`, `AL8` are never used. `L8` is treated as if it is `A8`.
+`R5G5B5`, `A8`, `AL8`, and `V16U16` are never used. `L8` is treated as if it is `A8` (I think).
 
 ## TextureType
 
