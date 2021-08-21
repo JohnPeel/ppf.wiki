@@ -95,7 +95,7 @@ This varies based on Version.
 | u32       | _ignored0  | (ignored)         |
 | u32       | _ignored1  | (ignored)         |
 | u32       | _ignored2  | (ignored)         |
-| u32       | unknown0   | ???               |
+| u32       | lock_count | (can be ignored)  |
 | Palette   | palette    | if format == PAL8 |
 | u8[*]     | texture    |                   |
 
