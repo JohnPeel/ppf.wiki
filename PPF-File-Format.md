@@ -135,10 +135,10 @@ This varies based on Version.
 | Name     | Value  |
 | -------- | ------ |
 | A8R8G8B8 | 0x0000 |
-| R8G8B8   | 0x0001 |
+| A0B8G8B8 | 0x0001 |
 | A4R4G4B4 | 0x0002 |
 | A1R5G5B5 | 0x0003 |
-| R5G5B5*  | 0x0004 |
+| A0R5G5B5 | 0x0004 |
 | R5G6B5   | 0x0005 |
 | A8*      | 0x0006 |
 | L8*      | 0x0007 |
