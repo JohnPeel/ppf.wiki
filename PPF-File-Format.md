@@ -105,10 +105,10 @@ This varies based on Version.
 
 ## Palette
 
-| Type       | Name     | Expected         |
-| ---------- | -------- | ---------------- |
-| u16        | unknown0 | 0                |
-| u32[0x100] | palette  | if unknown0 != 0 |
+| Type       | Name           | Expected               |
+| ---------- | -------------- | ---------------------- |
+| u16        | palette_handle | > 0                    |
+| u32[0x100] | palette        | if palette_handle != 0 |
 
 ## Path
 
