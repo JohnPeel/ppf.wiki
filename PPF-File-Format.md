@@ -138,13 +138,19 @@ This varies based on Version.
 | R8G8B8   | 0x0001 |
 | A4R4G4B4 | 0x0002 |
 | A1R5G5B5 | 0x0003 |
+| R5G5B5*  | 0x0004 |
 | R5G6B5   | 0x0005 |
-| A8       | 0x0007 |
+| A8*      | 0x0006 |
+| L8*      | 0x0007 |
+| AL8*     | 0x0008 |
 | DXT1     | 0x0009 |
 | DXT3     | 0x000a |
 | DXT5     | 0x000b |
 | V8U8     | 0x000c |
+| V16U16   | 0x000d |
 | PAL8     | 0x000e |
+
+`R5G5B5`, `A8`, `AL8` are never used. `L8` is treated as if it is `A8`.
 
 ## TextureType
 
