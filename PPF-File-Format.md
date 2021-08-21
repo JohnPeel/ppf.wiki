@@ -135,7 +135,7 @@ This varies based on Version.
 | Name     | Value  |
 | -------- | ------ |
 | A8R8G8B8 | 0x0000 |
-| A0B8G8B8 | 0x0001 |
+| R8G8B8 | 0x0001 |
 | A4R4G4B4 | 0x0002 |
 | A1R5G5B5 | 0x0003 |
 | A0R5G5B5 | 0x0004 |
