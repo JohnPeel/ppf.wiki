@@ -103,6 +103,10 @@ This varies based on Version.
 | Palette   | palette    | if format == PAL8 |
 | u8[*]     | texture    |                   |
 
+## Palette
+
+TODO
+
 ## Path
 
 | Type              | Name        | Expected                   |
