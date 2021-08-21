@@ -105,7 +105,10 @@ This varies based on Version.
 
 ## Palette
 
-TODO
+| Type       | Name     | Expected         |
+| ---------- | -------- | ---------------- |
+| u16        | unknown0 | 0                |
+| u32[0x100] | palette  | if unknown0 != 0 |
 
 ## Path
 
