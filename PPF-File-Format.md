@@ -77,8 +77,8 @@ This varies based on Version.
 | u32    | frame_count | >= 1         |
 | f32    | start_frame | >= 0         |
 | f32    | loop_frame  | >= 0         |
-| u32    | start_time  |              |
-| u32    | frame_rate  | Large        |
+| f32    | start_time  |              |
+| f32    | frame_rate  | Large        |
 | u32    | play_mode   | See PlayMode |
 | bool   | playing     | false        |
 | u8[3]^ | _padding    |              |
