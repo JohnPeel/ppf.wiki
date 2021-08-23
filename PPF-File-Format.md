@@ -17,7 +17,7 @@
 | u16                        | global_count    | > 0      |
 | Global[global_count]       | globals         |          |
 | u16                        | script_count    | > 0      |
-| Script[scirpt_count]       | scripts         |          |
+| Script[script_count]       | scripts         |          |
 | u8[*]                      | domain/scene    |          | 
 
 ? - This only exists if it's magic is next. These default to 0.
