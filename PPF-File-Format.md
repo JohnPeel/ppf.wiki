@@ -47,7 +47,7 @@ This varies based on Version.
 
 | Offset | Type        | Name         | Expected        |
 | ------ | ----------- | ------------ | --------------- |
-| 0x0000 | u32         | magic        | 0x31545820      |
+| 0x0000 | char[4]     | magic        | "XT1 "          |
 | 0x0004 | u32         | size         |                 |
 | 0x0008 | GameTexture | game_texture | (See Version 0) |
 
