@@ -10,16 +10,17 @@
 | Language[]?                | languages       |          |
 | u16                        | texture_count   | > 0      |
 | GameTexture[texture_count] | game_textures   |          |
+| char[4]                    | mesh_magic      | "MPAK"   |
 | u32                        | mesh_count      | > 0      |
 | Mesh[mesh_count]           | meshes          |          |
-| u16                        | scripts_version |          |
+| ScriptsVersion?            | scripts_version | 1 or 0   |
 | u16                        | global_count    | > 0      |
 | Global[global_count]       | globals         |          |
 | u16                        | script_count    | > 0      |
 | Script[scirpt_count]       | scripts         |          |
 | u8[*]                      | domain/scene    |          | 
 
-? - This only exists if it's magic is next.
+? - This only exists if it's magic is next. These default to 0.
 
 ## Version
 
@@ -117,6 +118,13 @@ This varies based on Version.
 | u16               | path_length | > 0                        |
 | char[path_length] | path        | path[path_length - 1] == 0 |
 
+## ScriptsVersion
+
+| Type | Name    | Expected |
+| ---- | ------- | -------- |
+| u16  | magic   | 0xFCFC   |
+| u16  | version | 0x0001   |
+
 ## Global
 
 | Type     | Name   | Expected |
@@ -142,10 +150,10 @@ This varies based on Version.
 | Name     | Value  |
 | -------- | ------ |
 | A8R8G8B8 | 0x0000 |
-| R8G8B8 | 0x0001 |
+| R8G8B8   | 0x0001 |
 | A4R4G4B4 | 0x0002 |
 | A1R5G5B5 | 0x0003 |
-| A0R5G5B5 | 0x0004 |
+| X1R5G5B5 | 0x0004 |
 | R5G6B5   | 0x0005 |
 | A8*      | 0x0006 |
 | L8*      | 0x0007 |
